@@ -2,9 +2,9 @@
   hosts: local
   connection: local
   vars:
-    ami_id: ami-0220d79f3f480ecf5
-    sg_id: sg-06cbfac048bc6f429 # replace with your SG ID
-    zone_id: "Z01986933OSMNS8YES912" # replace with your ID
+    ami_id: ami-0055977a6e828a4f4
+    sg_id: sg-064b3c4b59b777ca8 # replace with your SG ID
+    zone_id: "Z08761033I50XT6Z2AQ5R" # replace with your ID
     domain_name: "kranthi86s.fun"
     
     # we cam pass instances through command line using -e option 
