@@ -4,8 +4,8 @@
   vars:
     ami_id: ami-0055977a6e828a4f4
     sg_id: sg-064b3c4b59b777ca8 # replace with your SG ID
-    zone_id: "Z08761033I50XT6Z2AQ5R" # replace with your ID
-    domain_name: "kranthi86s.fun"
+    zone_id: "Z0808562FG8BS5HCZUZL" # replace with your ID
+    domain_name: "kranthi.fun"
     instances: # we cam pass instances through command line using -e option 
     # - mongodb
     # - mysql
